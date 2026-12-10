@@ -6,7 +6,7 @@
 > - **Franjas que quedan:** #3 hoy 16:30–19:00 (2,5 h) · #4 vie 13:00–18:00 (5 h) · #5 sáb 09:00–13:00 (4 h) · #6 lun 10:00–12:00 y 14:00–15:15 (3,25 h reales).
 > - **Presupuesto:** 150 + 300 + 240 + 195 = **885 min = 14 h 45 min**. El prompt dice 15 h; los 15 min de diferencia son el colchón de #6 (2 h + 1,25 h = 3,25 h, no 3,5 h).
 > - **Alcance:** corte 3 = Blanco caps. **5** (vectores), **6** (condicional) y **7** (teoremas límite). Los caps. 2–4 se usan solo como herramientas.
-> - **Premisa:** hoy se enseña **desde cero**. Ninguna fórmula se usa sin haber escrito antes qué significa y de dónde sale. Nada de «esto ya lo sabes».
+> - **Premisa:** hoy se enseña **desde cero**. Ninguna fórmula se usa sin haber escrito antes qué significa, cuándo se usa y qué datos necesita. **Nada de demostraciones:** todo se aprende resolviendo situaciones como las del profesor.
 > - **El domingo 13/12 no se toca:** es el único día de Álgebra y Conjuntos antes del 15/12.
 
 ---
@@ -39,7 +39,7 @@
 
 ### 0.3 Estrategias para mí (el que enseña)
 
-1. **Modo cero:** cada fórmula se abre en 3 pasos — qué dice, qué necesito, de dónde sale — antes de usarla.
+1. **Modo cero:** cada fórmula se abre en 3 pasos — qué dice, cuándo se usa y qué datos necesita — antes de usarla.
 2. **Un ejemplo guiado copiado a mano** antes de cualquier ejercicio solo. Sin excepción.
 3. **Glosa que da el camino, no el resultado:** la nota del margen solo se lee cuando el estudiante está trabado.
 4. **Tiempo visible en todo:** cada bloque, cada lectura, cada ejemplo y cada ejercicio con su franja y su minuto. Si no cuadra la suma, el bloque está mal diseñado.
@@ -50,7 +50,19 @@
 9. **Dificultad creciente:** 2–3 de reconocimiento, 2–3 de cálculo, 1 final tipo parcial contextualizado.
 10. **Una línea de «cómo lo replico»** al final de cada ejercicio: el estudiante escribe el algoritmo mental, no solo el resultado.
 11. **Máximo 2 temas por sesión.** Si no cabe, se parte; no se comprime.
-12. **Estilo del profesor:** situaciones aplicadas, comparar dos afirmaciones, elegir fórmula, numérica con distractores. El examen premia traducción y comparación, no demostraciones largas.
+12. **Estilo del profesor:** 100 % situaciones aplicadas; comparar dos afirmaciones, elegir fórmula, numérica con distractores. **Nada de demostraciones:** el examen premia traducción, cálculo y comparación.
+13. **Ejemplo guiado completo:** cada guiado lleva caja de herramientas, destino, paso a paso, chequeo, interpretación y algoritmo de replicación. Es el formato que se repite en todas las sesiones.
+
+### 0.4 Formato obligatorio de cada ejemplo guiado
+
+| Parte | Qué contiene | Para qué |
+|---|---|---|
+| Caja de herramientas | Todas las fórmulas y definiciones que se usan en el ejemplo, con diccionario. | No buscar en otra parte; todo queda a la vista. |
+| Destino | Qué piden y qué fórmula final lo calcula. | No calcular a ciegas. |
+| Paso a paso | Cada paso con herramienta, por qué, cuenta y chequeo. | Aprender el procedimiento, no solo el número. |
+| Chequeo | Un número o una cota que pueda fallar. | Detectar errores antes de entregar. |
+| Interpretación | Qué significa el resultado en la situación. | Responder como pide el profesor. |
+| Algoritmo de replicación | Los pasos numerados para otro enunciado. | Transferir a un ejercicio nuevo. |
 
 ---
 
@@ -58,7 +70,7 @@
 
 | # | Fecha | Horas | Objetivo verificable | Temas (prioridad) | Práctica | Entregable | Checkpoint |
 |---|---|---|---|---|---|---|---|
-| **3** | jue 10/12 | 2,5 | Calcular $\Cov$, $\rho$, $V(aX+bY)$ y leer una normal bivariada; resolver un ítem aplicado de 3 numerales. | Cov/$\rho$/combinaciones **C** · normal bivariada **C** · $\Sigma$ **I** | 3 ejercicios + 2 guiados | Formulario de 5 líneas + E1–E3 + registro de errores | $V(2X-3Y)$ y $P(X<65\mid Y=30)$ en < 10 min |
+| **3** | jue 10/12 | 2,5 | Resolver situaciones de $\Cov$, $\rho$, $V(aX+bY)$ y normal bivariada; resolver un ítem aplicado de 3 numerales. | Cov/$\rho$/combinaciones **C** · normal bivariada **C** · $\Sigma$ **I** | 2 guiados largos + 3 ejercicios | Tarjeta de 5 líneas + E1–E3 + registro de errores | $V(2X-3Y)$ y $P(X<65\mid Y=30)$ en < 10 min |
 | **4** | vie 11/12 | 5,0 | Distribuir sumas (convolución, Poisson, Gamma, normal) y usar la FGM; calcular la distribución de la media muestral. | Sumas **C** · FGM **I** · combinaciones de normales **C** · media muestral **C** | 8 ejercicios + 4 aplicados | Tabla de sumas + 6 ejercicios + 2 aplicados | «¿$X+Y\sim$?» y $V(aX+bY)$ en < 10 min |
 | **5** | sáb 12/12 | 4,0 | Aproximar con TCL (con corrección), enunciar Chebyshev/ley débil y resolver un mini-simulacro. | Convergencia **I** · Chebyshev/ley débil **C** · TCL **C** · corrección **C** | 8 ejercicios + mini-simulacro 30 min | «TCL en 5 pasos» + mini-simulacro corregido | $P(S>c)$ con TCL y corrección en < 10 min |
 | **6** | lun 14/12 | 3,25 | Simulacro final ≥ 65 % y cheatsheet de 1 página escrita de memoria. | Síntesis (sin temas nuevos) | Simulacro 90 min + corrección | Simulacro corregido + cheatsheet | ≥ 65 % y cheatsheet completa |
@@ -70,14 +82,14 @@
 | Hora | Bloque | Qué haces | Min |
 |---|---|---|---|
 | 16:30–16:35 | 0 | Protocolo, objetivo y materiales | 5 |
-| 16:35–16:50 | 0 | Diagnóstico escrito, sin apuntes (4 ítems) | 15 |
-| 16:50–17:05 | 1 | Repaso mínimo (5) + definiciones para copiar (10) | 15 |
-| 17:05–17:20 | 1 | **Qué demostramos:** atajo de Cov (7) + $V(X+Y)$ (8) | 15 |
-| 17:20–17:45 | 2 | **Ejemplo guiado 1:** tabla $3\times3$, Cov, $\rho$, $V(2X-3Y)$ | 25 |
-| 17:45–17:55 | — | Pausa | 10 |
-| 17:55–18:20 | 3 | **Ejemplo guiado 2:** normal bivariada 6.19 y condicional | 25 |
-| 18:20–18:40 | 3 | E1 (7) + E2 (13), solo | 20 |
-| 18:40–18:55 | 4 | E3 tipo parcial 6.20, solo | 15 |
+| 16:35–16:45 | 0 | Diagnóstico escrito, sin apuntes (4 ítems) | 10 |
+| 16:45–17:00 | 1 | Radar de identificación + definiciones para copiar | 15 |
+| 17:00–17:35 | 2 | **Ejemplo guiado 1:** caja de herramientas, tabla, Cov, $\rho$, $V(2X-3Y)$ | 35 |
+| 17:35–17:45 | — | Pausa | 10 |
+| 17:45–18:20 | 3 | **Ejemplo guiado 2:** normal bivariada 6.19, condicional y probabilidad | 35 |
+| 18:20–18:35 | 3 | E1 (6) + E2 (9), solo | 15 |
+| 18:35–18:50 | 3 | E3 tipo parcial 6.20, solo | 15 |
+| 18:50–18:55 | 4 | Control tipo parcial: dos afirmaciones | 5 |
 | 18:55–19:00 | 4 | Cierre: registro de errores y tarjeta de 5 líneas | 5 |
 | | | **Suma** | **150** |
 
@@ -105,7 +117,7 @@
 |---|---|---|---|
 | 09:00–09:10 | Recall | 3 preguntas de #4, sin apuntes | 10 |
 | 09:10–09:20 | Mini-lección | Mapa: convergencia → Chebyshev → ley débil → TCL | 10 |
-| 09:20–10:00 | Bloque 1 | Chebyshev y ley débil: definición, desigualdad, ejemplo | 40 |
+| 09:20–10:00 | Bloque 1 | Markov → Chebyshev → ley débil: definición, desigualdad, ejemplo | 40 |
 | 10:00–10:40 | Bloque 2 | TCL: estandarización y uso de $\Phi$ | 40 |
 | 10:40–10:50 | — | Pausa | 10 |
 | 10:50–11:30 | Bloque 3 | TCL con corrección $\pm0{,}5$ y aplicados | 40 |
@@ -156,12 +168,12 @@
 | 2.6 FGM | I | #4 | #4 (bloque 4) | #6 |
 | 3.1 Convergencia en probabilidad | I | #5 | #5 (bloque 1) | #6 |
 | 3.2 Convergencia en distribución / casi segura | I | #5 | #5 (bloque 1) | #6 |
-| 3.3 Chebyshev y ley débil | C | #5 | #5 (bloque 1) | #6 |
+| 3.3 Markov, Chebyshev y ley débil | C | #5 | #5 (bloque 1) | #6 |
 | 3.4 TCL | C | #5 | #5 (bloques 2–4) | #6 |
 | 3.5 Corrección $\pm0{,}5$ | C | #5 | #5 (bloque 3) | #6 |
 | 4.1 Estilo aplicado del profesor | C | #3–#5 | #3 E3, #4 bloque 5, #5 mini-simulacro | #6 |
 
-**Ningún tema evaluable queda sin práctica.** Lo único que se sacrifica si el tiempo no alcanza: la demostración formal de la ley fuerte, la prueba del TCL y la FGM como demostración (se usan como reconocimiento).
+**Ningún tema evaluable queda sin práctica.** No hay demostraciones en el plan. Lo único que se sacrifica si el tiempo no alcanza: los detalles de la ley fuerte y la FGM como demostración; la FGM se usa como herramienta de identificación de sumas.
 
 ---
 
@@ -169,23 +181,23 @@
 
 | Al terminar… | Debe estar cerrado |
 |---|---|
-| **10/12 (hoy)** | $\Cov=E(XY)-EX\,EY$ demostrado; $\rho$; $V(aX+bY)$; leer $\mu,\sigma,\rho$ de una normal bivariada y calcular $P(X<65\mid Y=30)$. |
-| **11/12** | Identificar y calcular sumas: Poisson, exponencial→Gamma, combinación de normales, media muestral; FGM como herramienta. **Contenido nuevo cerrado.** |
-| **12/12** | Chebyshev, ley débil, TCL y corrección; mini-simulacro ≥ 50 %. |
+| **10/12 (hoy)** | $\Cov=E(XY)-EX\,EY$; $\rho$; $V(aX+bY)$; leer $\mu,\sigma,\rho$ de una normal bivariada y calcular $P(X<65\mid Y=30)$. |
+| **11/12** | Identificar y calcular sumas: Poisson, exponencial→Gamma, combinación de normales, media muestral; FGM como herramienta. **Sumas cerradas.** |
+| **12/12** | Chebyshev, ley débil, TCL y corrección. **Último contenido nuevo cerrado.** Mini-simulacro ≥ 50 %. |
 | **14/12** | Simulacro 2 ≥ 65 %; cheatsheet de 1 página escrita de memoria; logística lista. |
 
 ---
 
 ## D. DIAGNÓSTICO Y SIMULACROS
 
-### D.1 Diagnóstico de hoy (15 min, sin apuntes)
+### D.1 Diagnóstico de hoy (10 min, sin apuntes)
 
 | # | Ítem | Qué mide | Respuesta |
 |---|---|---|---|
-| D1 | Tabla $2\times2$: $0{,}1;0{,}2;0{,}3;0{,}4$. Marginales e independencia. | Conjunta/marginal | $0{,}3/0{,}7$; $0{,}4/0{,}6$; $0{,}1\neq0{,}12$ → no independientes. |
-| D2 | $X=0,1$ con $p=0{,}3;0{,}7$. $E(X)$ y $V(X)$. | Esperanza/varianza | $0{,}7$; $0{,}21$. |
-| D3 | $V(X)=4$, $V(Y)=9$, $\Cov=2$. $V(2X-3Y)$. | Fórmula de la suma | $73$. |
-| D4 | ¿$\rho=0$ implica independencia? | Concepto | No; solo descarta relación lineal. |
+| D1 | Una tienda encuestó a 100 clientes; tabla $2\times2$: $0{,}1;0{,}2;0{,}3;0{,}4$. Marginales e independencia. | Conjunta/marginal | $0{,}3/0{,}7$; $0{,}4/0{,}6$; $0{,}1\neq0{,}12$ → no independientes. |
+| D2 | Una máquina clasifica piezas: $X=0,1$ con $p=0{,}3;0{,}7$. $E(X)$ y $V(X)$. | Esperanza/varianza | $0{,}7$; $0{,}21$. |
+| D3 | Un portafolio con $V(X)=4$, $V(Y)=9$, $\Cov=2$. $V(2X-3Y)$. | Fórmula de la suma | $73$. |
+| D4 | Un analista dice: «como $\rho=0$, son independientes». ¿Tiene razón? | Concepto | No; solo descarta relación lineal. |
 
 **Puntuación:** 2 puntos por ítem (0 = no empieza; 1 = plantea y no termina; 2 = correcto). Total 10.
 
@@ -199,8 +211,8 @@
 
 | Simulacro | Cuándo | Duración | Composición | Condiciones |
 |---|---|---|---|---|
-| **Mini** | sáb 12/12, 12:20–12:50 | 30 min | 4 ítems: Cov/$\rho$; normal bivariada; suma; TCL con corrección. | Sin apuntes, cronometrado. |
-| **2** | lun 14/12, 10:10–11:40 | 90 min | 6 ítems: conjunta/marginal; condicional; Cov/$\rho$; normal; suma; TCL/ley débil. | Sin apuntes, calculadora y tabla $\Phi$. |
+| **Mini** | sáb 12/12, 12:20–12:50 | 30 min | 4 ítems: Cov/$\rho$; normal bivariada; suma; TCL con corrección. Incluye una de «dos afirmaciones». | Sin apuntes, cronometrado. |
+| **2** | lun 14/12, 10:10–11:40 | 90 min | 6 ítems: conjunta/marginal; condicional; Cov/$\rho$; normal; suma; TCL/ley débil. **Dos de ellos son de «dos afirmaciones»/V-F**, como el profesor. | Sin apuntes, calculadora y tabla $\Phi$. |
 
 **Corrección (taxonomía de 5 errores):**
 
@@ -208,7 +220,7 @@
 |---|---|---|
 | E1 | No identifiqué el objeto (conjunta, condicional, suma, TCL). | Volver al Radar y repetir 2 ítems de identificación. |
 | E2 | Parámetro o unidad mal. | Reescribir el enunciado con unidades y parámetros subrayados. |
-| E3 | Definición mal aplicada. | MRD desde la definición, en 3 renglones. |
+| E3 | Definición mal aplicada. | Volver a la definición y escribirla en 3 renglones. |
 | E4 | Cuenta (integral, exponente, $\Phi$). | Repetir la cuenta en cadena, sin calculadora. |
 | E5 | No justifiqué el paso. | Reescribir el ejercicio con justificación por renglón. |
 
@@ -237,11 +249,10 @@
 | **B‑1. Hoy se cae.** | El contenido de hoy (Cov + normal) pasa al viernes 13:00–15:30; las sumas se comprimen a 2,5 h el viernes y el sábado se usa para límites + mini-simulacro. | Cov/$\rho$, normal condicional, TCL, simulacro y cheatsheet. |
 | **B‑2. Diagnóstico ≤ 3/10.** | Hoy se saltan E2; el viernes arranca con 20 min de límites/marginales. | Los 4 temas críticos. |
 | **B‑3. Un tema se atasca (> 30 min).** | Regla de los 3 renglones: definición, ejemplo mínimo, seguir. Se marca para el simulacro. | No se aborta la sesión. |
-| **B‑4. El final es acumulativo.** | Se quitan 45 min de #4 (pruebas de FGM) y #5 empieza con 90 min de «rescate caps. 2–4»: tabla de modelos, momentos, transformación de VA. | TCL, condicional, Cov, simulacro. |
-| **B‑5. El profesor no pide demostraciones.** | Se conservan solo las pruebas de Cov y $V(X+Y)$; el resto se usa como reconocimiento. Se gana tiempo para aplicados. | Las fórmulas y el radar. |
-| **B‑6. Faltan ≤ 2 días.** | Solo #4, #5 y #6. Se sacrifican convolución detallada, FGM y convergencia casi segura. | Poisson/normal, TCL + corrección, Cov, simulacro. |
+| **B‑4. El final es acumulativo.** | Se quitan 45 min de #4 (drills de convolución) y #5 empieza con 90 min de «rescate caps. 2–4»: tabla de modelos, momentos, transformación de VA. | TCL, condicional, Cov, simulacro. |
+| **B‑5. Faltan ≤ 2 días.** | Solo #4, #5 y #6. Se sacrifican convolución detallada, FGM y convergencia casi segura. | Poisson/normal, TCL + corrección, Cov, simulacro. |
 
-**Nunca se toca:** $\Cov$ y $V(aX+bY)$; normal bivariada y condicional; identificación de sumas; TCL con corrección; simulacro 1 y cheatsheet.
+**Nunca se toca:** $\Cov$ y $V(aX+bY)$; normal bivariada y condicional; identificación de sumas; TCL con corrección; mini-simulacro, simulacro 2 y cheatsheet.
 
 ---
 
@@ -254,20 +265,20 @@
 - [ ] #6 (14/12, 3,25 h) — simulacro 2 + cheatsheet.
 
 **Entregables**
-- [ ] #3: formulario de 5 líneas + E1–E3 + registro de errores.
+- [ ] #3: tarjeta de 5 líneas + E1–E3 + registro de errores.
 - [ ] #4: tabla de sumas + 6 ejercicios + 2 aplicados.
 - [ ] #5: «TCL en 5 pasos» + mini-simulacro corregido.
 - [ ] #6: simulacro 2 corregido + cheatsheet de 1 página.
 
-**Demostraciones de memoria**
-- [ ] $\Cov(X,Y)=E(XY)-EX\,EY$.
-- [ ] $V(X+Y)=VX+VY+2\Cov$.
-- [ ] $X,Y$ independientes $\Rightarrow E(XY)=EX\,EY$.
-- [ ] $f_{Y\mid X}=f_{X,Y}/f_X$ (definición, no demostración).
-- [ ] Ley débil (enunciado y primer renglón con Chebyshev).
-- [ ] TCL (enunciado y estandarización).
+**Ejercicios tipo parcial (sin apuntes)**
+- [ ] Una tabla: marginales, $\Cov$, $\rho$, $V(aX+bY)$.
+- [ ] Una densidad: $\Cov$, $\rho$, soporte y verificación.
+- [ ] Una normal bivariada: leer $\mu,\sigma,\rho$ y calcular la condicional.
+- [ ] Una suma: identificar el modelo y calcular.
+- [ ] Un TCL: estandarizar, corregir y concluir.
+- [ ] Dos afirmaciones: elegir la cierta y justificar.
 
-**Materiales (dejar listos el domingo 13/12)**
+**Materiales (dejar listos el sábado 12/12, antes de cerrar)**
 - [ ] Calculadora con batería.
 - [ ] Tabla $\Phi$ impresa.
 - [ ] 4 hojas A4 + lápiz + borrador + regla.
@@ -280,10 +291,10 @@
 | # | Supuesto | Estado | Qué necesito para afinar |
 |---|---|---|---|
 | 1 | El final cubre **solo el corte 3** (caps. 5–7). | SUPUESTO | Confirmar con el profe o el programa. Si es acumulativo → B‑4. |
-| 2 | El examen es **aplicado**, no de demostraciones largas. | SUPUESTO | Parciales viejos. Si pide demostraciones → B‑5. |
+| 2 | El examen es **aplicado**, sin demostraciones. | CONFIRMADO | Nada; el plan entero es situacional. |
 | 3 | Se permite calculadora y tabla $\Phi$. | SUPUESTO | Confirmar logística. |
 | 4 | La sesión #6 tiene 3,25 h reales, no 3,5 h. | VERIFICADO | 10:00–12:00 + 14:00–15:15 = 195 min. |
-| 5 | El estudiante dice «no sé nada» y quiere modo cero. | CONFIRMADO | Se enseña desde definición, sin asumir prerrequisitos. |
+| 5 | El estudiante dice «no sé nada» y quiere modo cero. | CONFIRMADO | Se enseña desde definición, sin asumir prerrequisitos; el ejemplo guiado es el centro. |
 | 6 | No hay transcripciones nuevas del 30/11–09/12 ni parciales viejos. | VERIFICADO | Si los hay, se usan para calibrar el simulacro 2. |
 
 ---
@@ -291,9 +302,9 @@
 ## ✅ DECISIONES QUE DEBES VALIDAR (no bloquean el arranque)
 
 1. **Alcance:** ¿el final es solo corte 3 o acumulativo? — cambia el 45 % de #5.
-2. **Hoy:** ¿arrancamos 16:30 con el PDF de Cov/normal, o lo das por perdido y activo B‑1?
-3. **Demostraciones:** ¿el profe pide demostraciones formales o solo cálculo aplicado?
+2. **Hoy:** ¿arrancamos con el PDF de Cov/normal, aunque sea tarde, o lo das por perdido y activo B‑1?
+3. **Demostraciones:** CONFIRMADO que no; el plan es 100 % aplicado. No se gastan minutos en pruebas.
 4. **Logística:** ¿calculadora y tabla $\Phi$ permitidas?
 5. **Material viejo:** ¿tienes parciales viejos o el programa del corte 3?
 
-> Si no contestas, arranco con los supuestos marcados: hoy Cov/normal, final solo corte 3, examen aplicado y calculadora permitida.
+> Si no contestas, arranco con los supuestos marcados: hoy Cov/normal, final solo corte 3, **examen aplicado sin demostraciones** y calculadora permitida.
