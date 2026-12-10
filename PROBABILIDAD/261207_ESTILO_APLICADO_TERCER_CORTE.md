@@ -189,3 +189,32 @@ Ordena de más fuerte a más débil: convergencia casi segura, en probabilidad, 
 - ❌ No se resuelven 30 ítems de golpe: se dosifican 2 por sesión.
 - ✅ Sí se usa el **formato** (dos afirmaciones, V/F, numérica, emparejar, ordenar) sobre **contenido del tercer corte**.
 - ✅ Sí se usan los **ejercicios del libro** caps. 5–7 como base.
+
+---
+
+## 9. FORMATO PRESENCIAL (según el primer parcial)
+
+El primer parcial es **4 problemas encadenados, escritos, sin opciones**. Cada numeral (a, b, c, d) se escribe separado y el siguiente puede usar el anterior, pero hay que decirlo. Para el tercer corte se responde igual.
+
+**Plantilla de cálculo (5 renglones):**
+1. Modelo y parámetros.
+2. Soporte o región (con dibujo si es densidad conjunta).
+3. Fórmula exacta.
+4. Cuenta en cadena, un renglón por paso, con justificación.
+5. Interpretación o verificación (¿densidad?, ¿probabilidad entre 0 y 1?).
+
+**Plantilla de demostración:**
+HIPÓTESIS → TESIS → DEMOSTRACIÓN (un renglón por paso, con la definición o el teorema que se usa) → CONCLUSIÓN.
+
+**Lo que el primer parcial mostró que el profe castiga:**
+- Escribir solo el resultado, sin el razonamiento.
+- No decir qué evento o qué objeto se está calculando.
+- Confundir independencia dos a dos con independencia en conjunto.
+- No justificar por qué se usa probabilidad total o Bayes.
+
+**Lo que el tercer parcial va a pedir con esta forma:**
+- 6.3: CDF, probabilidad, marginales, densidades.
+- 6.4: densidad, probabilidad, marginales, independencia.
+- 6.8: marginales, independencia, condicional.
+- 6.19: $\rho$, $Cov$, condicional, probabilidad condicional.
+- TCL: media, varianza, $z$, $\Phi$, corrección.
