@@ -5,8 +5,8 @@
 > - **Examen:** lunes **14/12/2026, 16:00**, escrito.
 > - **Alcance:** Blanco cap. **5** (vectores) + cap. **6** (condicional) + cap. **7** (límites).
 > - **Franjas:** 6 (23,25 h reales; 10:00–12:00 + 14:00–15:15 del 14 son 3,25 h).
-> - **Estado:** son las 09:12; la sesión #1 empieza a las **10:00**. El tema de la clase de hoy (16:00) está **PENDIENTE**: se reserva el bloque de §0.7 y no se inventa.
-> - **⚡ Arranque rápido:** si son las 10:00, abre §1.3, hoja en blanco, 30 min. No leas el resto hasta terminar el diagnóstico.
+> - **Estado (08/12):** el tema de la clase 07/12 (convergencia/TCL) ya está en `261207_CONVERGENCIA_TCL` y entra en #4. La recuperación del primer parcial va integrada en #2–#6: misma hoja del 14/12, sin día extra.
+> - **⚡ Arranque rápido:** cada sesión empieza por su diagnóstico o recall; no leas el cuaderno completo antes.
 > - **Relación con el otro archivo:** `261207_PLAN_PARCIAL_FINAL.md` queda como tabla de tiempos y Plan B ampliado. Este cuaderno es el que se usa para estudiar.
 
 ---
@@ -38,9 +38,10 @@ Al terminar las 6 franjas, **sin apuntes**, debes poder:
 | 1 | lun 07/12 | 10:00–13:00 | 3,00 | Diagnóstico + conjunta/marginales + independencia | Hoja #1 + P1 |
 | 2 | mar 08/12 | 11:00–13:00 y 15:00–17:00 | 4,00 | Condicional y esperanza condicional | Hoja #2 + P2/P3 |
 | 3 | jue 10/12 | 15:00–19:00 | 4,00 | Covarianza, matriz, normal multivariada, sumas | Hoja #3 + P4/P5 |
-| 4 | vie 11/12 | 13:00–18:00 | 5,00 | Media muestral + convergencias + TCL (+ tema pendiente) | «TCL en 5 pasos» + P9/P10 |
+| 4 | vie 11/12 | 13:00–18:00 | 5,00 | Media muestral + convergencias + TCL completo | «TCL en 5 pasos» + P9/P10 |
 | 5 | sáb 12/12 | 09:00–13:00 | 4,00 | Simulacro 1 + corrección | Simulacro corregido |
 | 6 | lun 14/12 | 10:00–12:00 y 14:00–15:15 | 3,25 | Cheatsheet + simulacro 2 | Cheatsheet 1 página |
+> **Recuperación integrada (espejo):** 25 min en #2 (Bayes E1), 35 en #3 (independencia E2 + propiedades E3), 35 en #4 (conteo E4/E5), 2 ítems en #5 y repaso en #6. No hay día extra: va en la misma hoja del 14/12.
 
 ### 0.5 Materiales
 
@@ -57,31 +58,24 @@ Cheatsheets `261111`, `261118`, `261125`, `261130`, `261123`, `261019`, `261109`
 | **R5** | «¿De dónde sale?» para todo objeto que aparece de la nada (una integral, una marginal, un testigo). |
 | **R6** | Verifica al final: normalización, rango del soporte, simetría, orden de magnitud. |
 
-### 0.7 ⏳ BLOQUE PENDIENTE — CLASE DEL LUNES 07/12 (16:00–18:00)
+**Regla de enseñanza (para mí):** ningún ejemplo condicional sin la conjunta; ninguna práctica sin un problema completo de 4 numerales; la recuperación se enseña desde cero, no se corrige.
 
-**Estado:** la clase todavía no ocurrió. Este bloque queda reservado y **no se rellena con supuestos**.
+### 0.7 ✅ TEMA DE LA CLASE 07/12 — RESUELTO: CONVERGENCIA Y TCL
 
-| Campo | Qué se escribirá cuando llegue la cheatsheet |
-|---|---|
-| Tema exacto | — |
-| Definiciones nuevas | — |
-| Teoremas / fórmulas | — |
-| Demostración que trae | — |
-| 3 ejercicios | — |
-| Errores típicos | — |
-| Encaje en el plan | — |
+**Cheatsheet:** `261207_CONVERGENCIA_TCL.md` (Markov, Chebyshev, 3 convergencias, leyes, TCL).
 
-**Espacio reservado:** 35–45 min dentro de la sesión #4 (viernes 11/12) y 1 ítem del simulacro 1.
+**Dónde entra:** sesión #4 (viernes 11/12), bloque de límites.
 
-**Dos escenarios posibles (no confirmados):**
+**Qué añade al plan:**
+- Markov ($X\ge0$).
+- Chebyshev (cota y despeje de $n$).
+- Orden $c.s.\Rightarrow P\Rightarrow d$.
+- Ley débil y fuerte.
+- TCL + corrección por continuidad.
 
-| Si la clase trata de… | Entonces… | Qué se ajusta |
-|---|---|---|
-| **Teoremas límite** (lo más probable por el plan de asignatura: convergencia, leyes, TCL). | El bloque entra en #4 y sustituye el repaso de TCL; P9 y P10 se mantienen. | #4 gana 30 min de práctica; el simulacro 1 incluye 1 ítem del tema. |
-| **Probabilidad/esperanza condicional** (si el profe va atrasado). | El bloque entra en #2 (martes) y #4 recupera 30 min para TCL. | #2 se reordena: primero la clase, después la ley de varianza total. |
-| **Otro tema** | Solo entra si es **prerrequisito** de un tema del corte o si el profe lo anuncia como evaluable. | Si no es evaluable, va al anexo y no se estudia. |
+**Ejercicios:** diapositivas del profe + libro cap. 7 (1, 2, 10, 11, 12, 14, 16) + ítems 5 y 7 de `261207_ESTILO_APLICADO_TERCER_CORTE.md`.
 
-> **Regla:** el tema pendiente no se estudia hasta tener la cheatsheet. Mientras tanto se avanza con #1 y #2, que no dependen de él.
+**Espacio que se libera:** los 35–45 min reservados en #4 se usan para práctica de límites y para 6.19 (normal bivariada) si no se alcanzó en #3.
 
 ---
 
@@ -330,7 +324,7 @@ Escribe de memoria:
 
 **Objetivo verificable.** Al terminar, sin apuntes: calcular $f_{Y\mid X}$, $F_{Y\mid X}$, $E(Y\mid X=x)$ y $V(Y)$ por la ley de varianza total.
 
-**Cronograma.** 11:00–11:15 **reparación de límites (intento 1)** · 11:15–11:25 mini-lección · 11:25–12:20 densidad y FDA condicional · 12:20–13:00 soporte no rectangular + 2 situacionales · 15:00–15:10 recall · 15:10–16:00 esperanza condicional + P2 · 16:00–16:40 varianza total + P3 · 16:40–16:50 pausa · 16:50–17:00 cierre.
+**Cronograma.** 11:00–11:10 reparación de límites (intento 1) · 11:10–11:20 mini-lección · 11:20–12:10 densidad y FDA condicional · 12:10–13:00 soporte no rectangular + 2 situacionales · 15:00–15:25 **Puente C1 (Bayes: antiaircraft) → condicional** · 15:25–15:35 recall · 15:35–16:20 esperanza condicional + P2 · 16:20–16:50 varianza total + P3 · 16:50–17:00 cierre.
 
 **Reparación (15 min, antes de condicional).** 4 drills del análisis §8: $f_Y$ en $y<1-x$; $P(X<1/2)$ sin cambiar límites; detectar que $f_Y=3$ no es densidad; refutar independencia con un punto válido. Se corrige con el semáforo, no con teoría.
 
@@ -363,7 +357,7 @@ Escribe de memoria:
 
 **Objetivo verificable.** Calcular $Cov$, $\rho$, $V(aX+bY)$, $\Sigma$ y la distribución de una suma (Poisson, exponencial, normal).
 
-**Cronograma.** 15:00–15:15 recall #2 · 15:15–15:25 mini-lección · 15:25–16:20 covarianza/correlación/varianza de la suma (P4, P5) · 16:20–17:05 vector de medias, $\Sigma$, normal multivariada · 17:05–17:15 pausa · 17:15–18:05 convolución y sumas (P6, P7) · 18:05–18:50 drill 6 · 18:50–19:00 cierre.
+**Cronograma.** 15:00–15:35 **C1 (repaso 10 min) + C2/C3 (25 min): independencia y propiedades → variables** · 15:35–15:45 recall #2 · 15:45–15:55 mini-lección · 15:55–16:40 covarianza/correlación/varianza de la suma (P4, P5) · 16:40–17:25 vector de medias, $\Sigma$, normal multivariada · 17:25–17:35 pausa · 17:35–18:20 convolución y sumas (P6, P7) · 18:20–18:50 drill 6 · 18:50–19:00 cierre.
 
 **Qué se demuestra y a qué se reduce.**
 
@@ -386,7 +380,9 @@ Escribe de memoria:
 
 **Ejemplo guiado (se escribe en la sesión).** $V(2X-3Y)$ con $VX=4$, $VY=9$, $Cov=2$: desenvolver la definición, sustituir, verificar el signo del término cruzado.
 
-**Ejercicios.** Profe: 6.5c, 6.6, 11.7c, 11.9c, 6.19a–b, 6.20; ítems 2 y 4 de `261207_ESTILO_APLICADO_TERCER_CORTE.md`; 2 situacionales.
+**Ejercicios.** Profe: 6.5c, 6.6, 11.7c, 11.9c, **6.19 completa (a–d)** y 6.20; ítems 2 y 4 de `261207_ESTILO_APLICADO_TERCER_CORTE.md`.
+
+**Problema completo (20 min).** 6.19 (a–d): $\rho$, $Cov$, condicional y probabilidad condicional. Es el formato del presencial.
 
 **Micro-simulacro.** $X\sim\mathrm{Poisson}(3)$, $Y\sim\mathrm{Poisson}(4)$ independientes: distribución de $X+Y$ y $V(X+Y)$.
 
@@ -396,7 +392,7 @@ Escribe de memoria:
 
 **Objetivo verificable.** Estandarizar y aproximar con TCL + corrección, y enunciar los 3 tipos de convergencia.
 
-**Cronograma.** 13:00–13:15 recall #3 · 13:15–13:25 mini-lección · 13:25–14:10 FGM de la suma, combinaciones normales, media muestral (P8) · 14:10–14:55 convergencias + Chebyshev + ley débil (P9) · 14:55–15:05 pausa · 15:05–16:05 TCL + corrección (P10) · 16:05–16:50 drill 10 · 16:50–17:00 pausa · 17:00–17:45 **tema pendiente** o 3 situacionales · 17:45–18:00 cierre.
+**Cronograma.** 13:00–13:35 **Espejo C4/C5 (conteo) → normalización** · 13:35–13:45 recall #3 · 13:45–13:55 mini-lección · 13:55–14:35 FGM de la suma, combinaciones normales, media muestral (P8) · 14:35–15:15 Markov + Chebyshev + ley débil (P9) · 15:15–15:25 pausa · 15:25–16:20 TCL + corrección (P10) · 16:20–16:55 drill 10 · 16:55–17:05 pausa · 17:05–17:45 3 situacionales del profe (límites) · 17:45–18:00 cierre.
 
 **Qué se demuestra y a qué se reduce.**
 
@@ -410,13 +406,17 @@ Escribe de memoria:
 
 | Término | Definición y qué hay que probar para usarlo | Fuente |
 |---|---|---|
+| Markov | $P(X\ge a)\le E(X)/a$ si $X\ge0$. | `261207_CONVERGENCIA_TCL` §2.A |
+| Chebyshev | $P(\lvert Z-\mu\rvert\ge\varepsilon)\le\sigma^2/\varepsilon^2$. | `261207_CONVERGENCIA_TCL` §2.B |
 | Convergencia en probabilidad | $P(\lvert X_n-X\rvert>\varepsilon)\to0$ para todo $\varepsilon>0$. | Blanco cap. 7 |
 | Convergencia en distribución | $F_n(x)\to F(x)$ en los puntos de continuidad de $F$. | Blanco cap. 7 |
 | Convergencia casi segura | $P(\lim X_n=X)=1$. | Blanco cap. 7 |
-| Chebyshev | $P(\lvert Z-\mu\rvert\ge\varepsilon)\le\sigma^2/\varepsilon^2$. | Blanco cap. 7 |
+| Ley fuerte | $\bar X_n\xrightarrow{c.s.}\mu$ si $E\lvert X_1\rvert<\infty$. | `261207_CONVERGENCIA_TCL` §2.F |
 | TCL | $\frac{S_n-n\mu}{\sigma\sqrt n}\to N(0,1)$ en distribución. | Blanco cap. 7 |
 
 **Ejemplo guiado (se escribe en la sesión).** 100 exponenciales de media 5: $P(S>550)$ con TCL. Mapa: $\mu_S=500$ → $\sigma_S=50$ → $z=1$ → $1-\Phi(1)$ → verificar orden de magnitud.
+
+**Material:** `261207_CONVERGENCIA_TCL`; diapositivas «Teoremas límites» del profe; libro cap. 7.
 
 **Ejercicios.** Diapositivas de Teoremas límites + libro cap. 7, ej. 1, 2, 10, 11, 12, 14 y 16; ítems 5 y 7 de `261207_ESTILO_APLICADO_TERCER_CORTE.md`; 3 situacionales.
 
@@ -435,11 +435,11 @@ Escribe de memoria:
 | Ítem | Tipo | Tema |
 |---|---|---|
 | 1 | Demostración | P1 o P2 o P3 o P4 o P5 o P9 |
-| 2 | Demostración | la que no salió en 1 |
-| 3 | Cálculo | conjunta/marginales/condicional |
-| 4 | Cálculo | covarianza/varianza de suma/sumas |
-| 5 | Situacional | TCL con corrección |
-| 6 | Situacional | vector de medias/normal multivariada |
+| 2 | Cálculo | conjunta/marginales/condicional |
+| 3 | Cálculo | covarianza/varianza de suma/sumas |
+| 4 | Situacional | TCL con corrección |
+| 5 | Situacional | vector de medias/normal multivariada |
+| 6 | **Recuperación** | C1 (Bayes/antiaircraft) o C2 (independencia/monedas) |
 
 **Condiciones.** Sin apuntes, cronometrado, calculadora y tabla $\Phi$. Corrección con la taxonomía E1–E5 (identificación, parámetro/unidad, definición, cuenta, justificación).
 
@@ -447,7 +447,7 @@ Escribe de memoria:
 
 ## 6. SESIÓN #6 — LUNES 14/12 (3,25 h): CHEATSHEET + SIMULACRO 2
 
-**Cronograma.** 10:00–10:45 cheatsheet a mano · 10:45–12:00 simulacro 2 (5 ítems) · 12:00–14:00 pausa · 14:00–14:35 corrección · 14:35–15:00 repaso de lo fallado + logística · 15:00–15:15 salida.
+**Cronograma.** 10:00–10:40 cheatsheet a mano · 10:40–11:55 simulacro 2 (5 ítems: 1 de recuperación + 4 del corte) · 11:55–12:00 registro rápido · 12:00–14:00 pausa · 14:00–14:35 corrección · 14:35–14:50 repaso de recuperación · 14:50–15:00 repaso del corte + logística · 15:00–15:15 salida.
 
 **Cheatsheet (1 página, 4 bloques).**
 
@@ -458,7 +458,7 @@ Escribe de memoria:
 | C. Sumas | convolución, Poisson, exponencial→Gamma, FGM, combinación normal, $\bar X$ |
 | D. Límites | 3 convergencias, Chebyshev, ley débil, TCL, corrección $\pm0{,}5$, tabla $\Phi$ |
 
-**Simulacro 2.** 5 ítems: 1 por cada error del simulacro 1 + 1 demostración + 1 TCL. ≥ 70 % para cerrar.
+**Simulacro 2.** 5 ítems: 1 de recuperación (C1 o C2), 1 demostración, 1 condicional, 1 covarianza/sumas y 1 TCL. ≥ 70 %.
 
 ---
 
@@ -511,8 +511,11 @@ Escribe de memoria:
 - [ ] #4 (11/12): media muestral + convergencias + TCL + P9/P10
 - [ ] #5 (12/12): simulacro 1 ≥ 60 %
 - [ ] #6 (14/12): cheatsheet + simulacro 2 ≥ 70 %
+- [ ] C1 (Bayes) y C2 (independencia) resueltos
+- [ ] C3 (propiedades) y C4/C5 (conteo) resueltos
+- [ ] 2 ítems de recuperación en simulacro 1 y 1 en simulacro 2
 - [ ] P1, P2, P3, P4, P5, P9 de memoria
-- [ ] Tema pendiente de la clase 07/12 integrado (cuando llegue la cheatsheet)
+- [ ] Convergencia/TCL integrado (`261207_CONVERGENCIA_TCL`)
 
 ### E. Claves
 
@@ -542,7 +545,11 @@ $c=1$; $f_X(x)=2x$ en $(0,1)$; $f_Y(y)=y/2$ en $(0,2)$; $f_Xf_Y=xy=f$ → **inde
 
 ## 8. DECISIONES QUE DEBES VALIDAR
 
-1. **Tema pendiente:** cuando llegue la cheatsheet de la clase de hoy, dime el tema y la lleno en §0.7. Hasta entonces no se estudia.
+1. **Recuperación:** ¿va en la misma hoja del 14/12? — ya está integrada en #2–#6; si cambia la fecha, se reajustan los bloques.
 2. **Alcance:** ¿el final es solo corte 3 o acumulativo? — cambia 45 min de #4.
 3. **Demostraciones:** ¿el profe pide demostraciones formales o solo cálculo? — si solo cálculo, recorto P1–P3 y gano 60 min de práctica.
-4. **Hoy:** ¿usas la franja 10:00–13:00 completa? — si llegas tarde, se recorta el diagnóstico, no el Bloque 1.
+4. **Sesión #2:** ¿usas las dos franjas (11:00–13:00 y 15:00–17:00)? — si llegas tarde, se recorta el recall, no el bloque de condicional.
+
+
+---
+
