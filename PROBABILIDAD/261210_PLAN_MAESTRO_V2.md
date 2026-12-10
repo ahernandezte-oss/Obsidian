@@ -1,12 +1,13 @@
 # 🎯 PLAN MAESTRO v2 — PARCIAL FINAL DE PROBABILIDAD (modo cero)
 
 > **🧾 FICHA**
-> - **Generado:** jueves 10/12/2026, 16:28 (America/Bogota).
+> - **Actualizado:** jueves 10/12/2026, 16:50 (America/Bogota).
 > - **Examen:** lunes **14/12/2026, 16:00**, escrito.
 > - **Franjas que quedan:** #3 hoy 16:30–19:00 (2,5 h) · #4 vie 13:00–18:00 (5 h) · #5 sáb 09:00–13:00 (4 h) · #6 lun 10:00–12:00 y 14:00–15:15 (3,25 h reales).
 > - **Presupuesto:** 150 + 300 + 240 + 195 = **885 min = 14 h 45 min**. El prompt dice 15 h; los 15 min de diferencia son el colchón de #6 (2 h + 1,25 h = 3,25 h, no 3,5 h).
 > - **Alcance:** corte 3 = Blanco caps. **5** (vectores), **6** (condicional) y **7** (teoremas límite). Los caps. 2–4 se usan solo como herramientas.
 > - **Premisa:** hoy se enseña **desde cero**. Ninguna fórmula se usa sin haber escrito antes qué significa, cuándo se usa y qué datos necesita. **Nada de demostraciones:** todo se aprende resolviendo situaciones como las del profesor.
+> - **Meta:** **3 seguro** con tabla + normal; **5** con densidad, control e interpretación.
 > - **El domingo 13/12 no se toca:** es el único día de Álgebra y Conjuntos antes del 15/12.
 
 ---
@@ -63,6 +64,17 @@
 | Chequeo | Un número o una cota que pueda fallar. | Detectar errores antes de entregar. |
 | Interpretación | Qué significa el resultado en la situación. | Responder como pide el profesor. |
 | Algoritmo de replicación | Los pasos numerados para otro enunciado. | Transferir a un ejercicio nuevo. |
+
+### 0.5 Ruta 3 → 5
+
+| Para asegurar el **3** | Para llegar al **5** |
+|---|---|
+| Tabla: marginales, $\Cov$, $\rho$, $V(aX+bY)$ (E1). | Densidad con soporte no rectangular: $\Cov$ y $\rho$ (E2). |
+| Normal: leer $\mu,\sigma,\rho$ y una condicional (E3). | Ítem aplicado completo de 3 numerales, con interpretación (E3). |
+| Dos afirmaciones: distinguir $\Cov=0$ de independencia (control). | Justificar las dos afirmaciones con un contraejemplo o una factorización (control). |
+| Fórmulas y cuentas sin error. | Cero errores de cuenta y chequeo escrito en cada ejercicio. |
+
+**Regla:** el 3 se asegura con E1 y E3; el 5 se construye con E2, el control y la interpretación. No se trata de hacer más ejercicios: se trata de hacer bien esas dos columnas.
 
 ---
 
