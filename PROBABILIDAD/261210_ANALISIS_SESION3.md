@@ -1,7 +1,7 @@
 # 🔎 ANÁLISIS DE LA SESIÓN 3 — 10/12/2026
 
 > **🧾 FICHA**
-> - **Material analizado:** 9 fotos del cuaderno (diagnóstico, guiado 1, guiado 2, E3 y notas al margen).
+> - **Material analizado:** 12 fotos del cuaderno (diagnóstico, guiado 1, guiado 2, E3 y notas al margen).
 > - **Temas:** covarianza, correlación, $V(aX+bY)$, normal bivariada y condicional.
 > - **Objetivo:** no calificar; detectar el mecanismo del error y cambiar la enseñanza para el viernes.
 > - **Archivo acumulativo:** `PERFIL_APRENDIZAJE.md`.
