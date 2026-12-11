@@ -6,6 +6,7 @@
 > - **Tiempo real que queda:** hoy 15:00–18:00 (3 h) + sábado 09:00–13:00 (4 h) + lunes 10:00–12:00 y 14:00–15:15 (3,25 h) = **10,25 h**.
 > - **Objetivo:** **3 seguro**, **5 posible**. Sin demostraciones. Todo se aprende con diccionario, arquetipos y drill.
 > - **Material de hoy:** `261211_MODO_FUERZA_BRUTA.pdf`.
+- **Hoja de reparación:** `261211_FORMULARIO_ENTRADAS.pdf` (fórmulas con entradas, errores de hoy y drill).
 
 ---
 
@@ -43,12 +44,13 @@ Con 10 h no alcanza para otro curso constructivo. Se cambia a:
 | Hora | Qué | Min |
 |---|---|---|
 | 09:00–09:10 | Recall: 10 fórmulas de memoria | 10 |
-| 09:10–09:40 | Arquetipo TCL/Chebyshev | 30 |
-| 09:40–10:20 | Drill de límites (4 ítems) | 40 |
-| 10:20–10:30 | Pausa | 10 |
-| 10:30–11:30 | **Simulacro 1** (6 ítems, 60 min) | 60 |
-| 11:30–12:10 | Corrección y taxonomía de errores | 40 |
-| 12:10–12:50 | Reparación de los 3 errores más caros | 40 |
+| 09:10–09:40 | **Fórmulas con entradas + drill de parámetros** | 30 |
+| 09:40–10:10 | Arquetipo TCL/Chebyshev | 30 |
+| 10:10–10:20 | Pausa | 10 |
+| 10:20–11:20 | **Simulacro 1** (6 ítems, 60 min) | 60 |
+| 11:20–12:00 | Corrección y taxonomía de errores | 40 |
+| 12:00–12:40 | Reparación de los 3 errores más caros | 40 |
+| 12:40–12:50 | Drill de parámetros 2 (6 ítems) | 10 |
 | 12:50–13:00 | Cierre: tarjeta de fórmulas | 10 |
 
 ### Domingo 13/12
