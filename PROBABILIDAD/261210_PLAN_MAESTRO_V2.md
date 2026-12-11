@@ -59,6 +59,7 @@
 | Parte | Qué contiene | Para qué |
 |---|---|---|
 | Caja de herramientas | Todas las fórmulas y definiciones que se usan en el ejemplo, con diccionario. | No buscar en otra parte; todo queda a la vista. |
+| ¿De dónde sale? | Explicación en palabras del origen de la fórmula y de cada término. | No ejecutar a ciegas; entender qué se está usando. |
 | Destino | Qué piden y qué fórmula final lo calcula. | No calcular a ciegas. |
 | Paso a paso | Cada paso con herramienta, por qué, cuenta y chequeo. | Aprender el procedimiento, no solo el número. |
 | Chequeo | Un número o una cota que pueda fallar. | Detectar errores antes de entregar. |
@@ -105,21 +106,21 @@
 | 18:55–19:00 | 4 | Cierre: registro de errores y tarjeta de 5 líneas | 5 |
 | | | **Suma** | **150** |
 
+> **Tiempos reales de esta sesión:** los guiados tomaron 45–50 min cada uno; E1/E2 no alcanzaron y E3 quedó incompleto. La tabla de arriba es el plan; la lección está en A.5. Para repetir #3: un guiado + un ejercicio, no dos guiados + tres ejercicios.
+
 ### A.2 Detalle de la sesión #4 (viernes, 300 min)
 
 | Hora | Bloque | Qué haces | Min |
 |---|---|---|---|
-| 13:00–13:10 | Recall | 3 preguntas de #3 + 1 de condicional, sin apuntes | 10 |
-| 13:10–13:20 | Mini-lección | Suma = convolución; FGM = «la suma se vuelve producto» | 10 |
-| 13:20–14:00 | Bloque 1 | Sumas discretas: convolución, Poisson, binomial | 40 |
-| 14:00–14:40 | Bloque 2 | Sumas continuas: convolución, exponencial → Gamma | 40 |
-| 14:40–14:50 | — | Pausa | 10 |
-| 14:50–15:30 | Bloque 3 | Combinaciones lineales de normales y media muestral | 40 |
-| 15:30–16:10 | Bloque 4 | FGM: definición, propiedades y tabla de sumas | 40 |
-| 16:10–16:20 | — | Pausa | 10 |
-| 16:20–17:05 | Bloque 5 | 4 ejercicios aplicados (contexto, no cuentas sueltas) | 45 |
-| 17:05–17:40 | Drill | 5 ítems cronometrados, sin apuntes | 35 |
-| 17:40–17:50 | Corrección | Taxonomía de errores + rehacer 1 ítem | 10 |
+| 13:00–13:20 | Reparación | Signo de $V(aX+bY)$, estandarización y términos de la condicional (con las dudas de hoy) | 20 |
+| 13:20–14:05 | Guiado 1 | Sumas discretas: convolución, Poisson, binomial | 45 |
+| 14:05–14:50 | Guiado 2 | Sumas continuas: convolución, exponencial → Gamma | 45 |
+| 14:50–15:00 | — | Pausa | 10 |
+| 15:00–15:45 | Guiado 3 | Combinaciones lineales de normales y media muestral | 45 |
+| 15:45–16:30 | Ejercicios | 3 ejercicios aplicados, solo | 45 |
+| 16:30–16:40 | — | Pausa | 10 |
+| 16:40–17:20 | FGM | Mini-lección + tabla de sumas + 2 ejercicios | 40 |
+| 17:20–17:50 | Drill | 4 ítems cronometrados, sin apuntes | 30 |
 | 17:50–18:00 | Cierre | Tabla de sumas + registro de errores | 10 |
 | | | **Suma** | **300** |
 
@@ -153,6 +154,23 @@
 | | | **Suma** | **195** |
 
 > Los 15 min hasta las 15:30 quedan como colchón. No se usa contenido nuevo: el examen es a las 16:00.
+
+### A.5 Lecciones de la sesión 3 (tiempos reales)
+
+| Bloque | Planeado | Real observado | Ajuste |
+|---|---|---|---|
+| Diagnóstico | 10 min | 10 min | Bien. |
+| Radar + definiciones | 15 min | 20 min | La copia a mano toma más; dar 20. |
+| Ejemplo guiado 1 | 35 min | 45–50 min | Dar 45 y recortar un ejercicio. |
+| Pausa | 10 min | 10 min | Bien. |
+| Ejemplo guiado 2 | 35 min | 50 min | Dar 50 si el tema es nuevo. |
+| E1/E2 | 15 min | no alcanzó | Un solo ejercicio de 20 min. |
+| E3 | 15 min | incompleto | 25 min mínimo para un ítem de 3 numerales. |
+| Control + cierre | 10 min | no alcanzó | 10 min. |
+
+**Conclusión:** en 2,5 h no caben dos guiados de 35 + tres ejercicios. Con este ritmo, una sesión de 2,5 h debe ser **un guiado de 45 min + un ejercicio de 20 min**, o dos guiados y **cero** ejercicios. Para #3 se intentó demasiado; el contenido se defendió, pero el tiempo no.
+
+**Para #4:** empezar con 20 min de reparación de los huecos de hoy (signo de $V(aX+bY)$, estandarización y términos de la condicional) antes de sumas. Ajustar los bloques a 45 min máximo.
 
 ---
 
@@ -207,7 +225,7 @@
 | # | Ítem | Qué mide | Respuesta |
 |---|---|---|---|
 | D1 | Una tienda encuestó a 100 clientes; tabla $2\times2$: $0{,}1;0{,}2;0{,}3;0{,}4$. Marginales e independencia. | Conjunta/marginal | $0{,}3/0{,}7$; $0{,}4/0{,}6$; $0{,}1\neq0{,}12$ → no independientes. |
-| D2 | Una máquina clasifica piezas: $X=0,1$ con $p=0{,}3;0{,}7$. $E(X)$ y $V(X)$. | Esperanza/varianza | $0{,}7$; $0{,}21$. |
+| D2 | Una máquina clasifica piezas: $P(X=1)=0{,}3$ y $P(X=0)=0{,}7$. $E(X)$ y $V(X)$. | Esperanza/varianza | $0{,}3$; $0{,}21$. |
 | D3 | Un portafolio con $V(X)=4$, $V(Y)=9$, $\Cov=2$. $V(2X-3Y)$. | Fórmula de la suma | $73$. |
 | D4 | Un analista dice: «como $\rho=0$, son independientes». ¿Tiene razón? | Concepto | No; solo descarta relación lineal. |
 
@@ -277,7 +295,7 @@
 - [ ] #6 (14/12, 3,25 h) — simulacro 2 + cheatsheet.
 
 **Entregables**
-- [ ] #3: tarjeta de 5 líneas + E1–E3 + registro de errores.
+- [ ] #3: tarjeta de 5 líneas + E1/E2 + E3 (E3 se retoma en #4) + registro de errores.
 - [ ] #4: tabla de sumas + 6 ejercicios + 2 aplicados.
 - [ ] #5: «TCL en 5 pasos» + mini-simulacro corregido.
 - [ ] #6: simulacro 2 corregido + cheatsheet de 1 página.
@@ -306,7 +324,7 @@
 | 2 | El examen es **aplicado**, sin demostraciones. | CONFIRMADO | Nada; el plan entero es situacional. |
 | 3 | Se permite calculadora y tabla $\Phi$. | SUPUESTO | Confirmar logística. |
 | 4 | La sesión #6 tiene 3,25 h reales, no 3,5 h. | VERIFICADO | 10:00–12:00 + 14:00–15:15 = 195 min. |
-| 5 | El estudiante dice «no sé nada» y quiere modo cero. | CONFIRMADO | Se enseña desde definición, sin asumir prerrequisitos; el ejemplo guiado es el centro. |
+| 5 | El estudiante dice «no sé nada» y quiere modo cero; pide el **porqué de cada fórmula y cada término**. | CONFIRMADO | Se enseña desde definición, sin asumir prerrequisitos; el ejemplo guiado es el centro y cada fórmula lleva su «¿de dónde sale?». |
 | 6 | No hay transcripciones nuevas del 30/11–09/12 ni parciales viejos. | VERIFICADO | Si los hay, se usan para calibrar el simulacro 2. |
 
 ---
