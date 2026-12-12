@@ -7,6 +7,7 @@
 > - **Objetivo:** **3 seguro**, **5 posible**. Sin demostraciones. Todo se aprende con diccionario, arquetipos y drill.
 > - **Material de hoy:** `261211_MODO_FUERZA_BRUTA.pdf`.
 - **Hoja de reparación:** `261211_FORMULARIO_ENTRADAS.pdf` (fórmulas con entradas, errores de hoy y drill).
+- **Hoja de probabilidades que faltaron:** `261212_PROBABILIDADES_FALTANTES.pdf` (colas Poisson/Gamma, cola normal y esperanza condicional).
 
 ---
 
@@ -61,12 +62,14 @@ Con 10 h no alcanza para otro curso constructivo. Se cambia a:
 
 | Hora | Qué | Min |
 |---|---|---|
-| 10:00–10:15 | Cheatsheet de 1 página, de memoria | 15 |
-| 10:15–11:30 | **Simulacro 2** (6 ítems, 75 min) | 75 |
-| 11:30–12:00 | Corrección | 30 |
+| 10:00–10:10 | Recall: 10 fórmulas de memoria | 10 |
+| 10:10–10:35 | **Probabilidades que faltaron**: colas Poisson/Gamma, cola normal, $E(Y\mid X=x)$ | 25 |
+| 10:35–11:00 | **Signos y parámetros**: $V(aX+bY)$, $\sigma=\sqrt{np(1-p)}$, $\sigma_S=\sigma\sqrt n$ | 25 |
+| 11:00–12:00 | **Simulacro 2** (6 ítems, 60 min) | 60 |
 | 12:00–14:00 | Almuerzo; no estudiar tema nuevo | — |
-| 14:00–14:40 | Repaso de los 3 errores + fórmulas | 40 |
-| 14:40–15:00 | Logística: calculadora, $\Phi$, lápiz | 20 |
+| 14:00–14:20 | **Corrección** (20 min, no 40) | 20 |
+| 14:20–14:40 | Cheatsheet de 1 página, de memoria | 20 |
+| 14:40–15:00 | Estrategia de examen y trampas | 20 |
 | 15:00–15:15 | Colchón / caminar al examen | 15 |
 
 ---
