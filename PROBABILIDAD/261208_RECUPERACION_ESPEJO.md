@@ -1,8 +1,8 @@
 # 🪞 RECUPERACIÓN EN ESPEJO — PRIMER CORTE
 
 > **Material del profe:** `Espacios de probabilidad` (43 diapositivas), `Ejercicios en clase` (2 páginas), `Ejercicios propuestos` (8 páginas), `Soluciones de los ejercicios en clase` (4 páginas).
-> **No se usan las preguntas del primer parcial.** Se usan los ejercicios del profe, que son el nivel real.
-> **Dónde va:** integrado en #2–#6, no en un día aparte.
+> **Las preguntas del primer parcial se usan solo como diagnóstico** (ver `261208_RECUPERACION_PRIMER_PARCIAL.md`). La práctica nueva son los ejercicios C1–C6 y los del profe.
+> **Dónde va:** plan nuevo en [261214_PLAN_RECUPERACION_PRIMER_CORTE.pdf](<261214_PLAN_RECUPERACION_PRIMER_CORTE.pdf>): martes 15/12 14:00–21:30 y miércoles 16/12 10:00–15:30.
 
 ---
 
