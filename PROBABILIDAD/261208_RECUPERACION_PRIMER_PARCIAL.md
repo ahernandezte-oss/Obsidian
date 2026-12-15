@@ -1,12 +1,12 @@
 # 🩹 PRIMER PARCIAL — DIAGNÓSTICO (NO ES LA PRÁCTICA)
 
-> **Aviso:** este archivo conserva el análisis y las soluciones del primer parcial. **No se usa como práctica:** los ejercicios nuevos del profe están en `261208_RECUPERACION_ESPEJO.md` (E1–E6).
+> **Aviso:** este archivo conserva el análisis y las soluciones del primer parcial. **No se usa como práctica:** los ejercicios nuevos del profe están en `261208_RECUPERACION_ESPEJO.md` (C1–C6).
 
 > **🧾 FICHA**
 > - **Examen:** primer parcial presencial (foto enviada el 08/12). 4 problemas, todos del capítulo 1.
-> - **Recuperación:** SUPUESTO 16/12/2026 (el plan de asignatura dice «actividad evaluativa de recuperación» el 16/12). Confirmar.
-> - **Prioridad:** baja. Primero el tercer parcial (14/12); esto se estudia después del 14/12.
-> - **Dónde está el plan:** integrado en el cuaderno maestro, en #2–#6 (25 min en #2, 35 en #3, 35 en #4, 1 ítem en cada simulacro). No hay día extra: la recuperación va en la misma hoja del 14/12.
+> - **Recuperación:** miércoles **16/12/2026, 16:00–18:00**; sobre **3.0**; sin calculadora, sin cuartillas y sin libros; reemplaza la nota del primer parcial. Confirmado.
+> - **Prioridad:** alta. El tercer parcial ya pasó; la recuperación es el 16/12.
+> - **Dónde está el plan:** [261214_PLAN_RECUPERACION_PRIMER_CORTE.pdf](<261214_PLAN_RECUPERACION_PRIMER_CORTE.pdf>); martes 15/12 de 14:00 a 21:30 y miércoles 16/12 de 10:00 a 15:30.
 
 ---
 
@@ -31,12 +31,14 @@ $$
 3p+3(3p)=12p=1\Rightarrow p=\frac{1}{12},\qquad P(\text{par})=\frac14.
 $$
 - **(a) impar y ≤4:** $\{1,3\}$ → $2p=\frac16$.
-- **(b) impar y >4:** $\{5\}$ → $p=\frac{1}{12}$.
+- **(b) impar o >4:** $A\cup B=\{1,3,5,6\}$ → $\frac{3}{12}+\frac{3}{12}=\frac12$.
 - **(c) (impar y >4) o (no impar y no >4):** $\{5\}\cup\{2,4\}$ → $\frac{1}{12}+\frac14+\frac14=\frac{7}{12}$.
 - **(d) impar dado $\{5,6\}$:**
 $$
 P(A\mid\{5,6\})=\frac{P(\{5\})}{P(\{5,6\})}=\frac{1/12}{1/12+1/4}=\frac14.
 $$
+
+> **Corrección 14/12/2026:** el inciso (b) dice «impares **o** mayores que cuatro», no «impares **y** mayores que cuatro». La respuesta es $1/2$, no $1/12$. El archivo anterior había leído mal la foto.
 
 ### Problema 2 — Póker
 Total de manos: $\binom{52}{5}=2\,598\,960$.
@@ -48,6 +50,8 @@ $$
 $$
 \frac{13\cdot4\cdot12\cdot6}{2\,598\,960}=\frac{3\,744}{2\,598\,960}=\frac{6}{4165}\approx0{,}001441.
 $$
+
+> **Nota (14/12/2026):** el enunciado de la foto dice «dos pares (pero no un póquer)»; la solución interpreta «dos pares» como dos pares sin full house (la quinta carta de otro rango). Es la interpretación estándar. Si el profe usa «póquer» como full, confirmar.
 
 ### Problema 3 — Dos urnas
 Urna 1: 7R, 5B (12). Urna 2: 2R, 4B (6). Dado: $>4$ (prob $1/3$) → saca de U1, pasa a U2, saca de U2. $\le4$ (prob $2/3$) → saca de U2, pasa a U1, saca de U1.
@@ -64,6 +68,8 @@ $$
 P(>4\mid R)=\frac{\frac13\cdot\frac{31}{84}}{\frac13\cdot\frac{31}{84}+\frac23\cdot\frac{22}{39}}=\frac{403}{1635}\approx0{,}2465,
 $$
 luego $P(\le4\mid R)\approx0{,}7535$. Es más probable que haya salido **≤4** (1, 2, 3 o 4). Si se pide un número exacto, los cuatro tienen la misma probabilidad posterior.
+
+> **Nota (14/12/2026):** la pregunta pide «la cantidad de puntos que se obtuvo en el dado más probablemente»; la respuesta es **1, 2, 3 o 4 (empatados)**. No basta responder «≤4» como si fuera un número.
 
 ### Problema 4 — Independencia
 Un lanzamiento: $A=\{2,4,6\}$, $B=\{1,2,3,4\}$, $C=\{2,3,5\}$.
